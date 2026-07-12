@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "874073051055",
+    "project_id": "telehealth-db2e8",
+    "storage_bucket": "telehealth-db2e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874073051055:android:ff5609172fae14ddfae95a",
+        "android_client_info": {
+          "package_name": "com.example.telehealth_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjFi_0dtd22YJbUVQkzsy8G1f-nfTT-8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
